@@ -1,0 +1,11 @@
+<footer id="contact" class="container_footer fontQuantico"
+  [ngClass]="{ 'imprint-footer': isImprintPage || isPolicyPage || isScreenSmall }">
+  <div class="footer_imprint" *ngIf="isImprintPage || isPolicyPage || isScreenSmall">
+    <img src="./assets/img/meric_kalkan.logo.png" alt="Meric Kalkan Logo">
+    <span class="text">Meric Kalkan 2025</span>
+    <div class="footer-extra">
+      <span><a class="Legal_notice" href="imprint" >{{'letuswork.legalnotice' | translate}}</a></span>
+      <span><a class="privacy_policy" href="policy" >{{'letuswork.privaci' | translate}}</a></span>
+    </div>
+  </div>
+</footer>
